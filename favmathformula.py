@@ -1,3 +1,7 @@
+''''Name: favmathformula.py
+Author: Marvin Perez
+Purpose: Plot the Gaussian function and save it as an image file.
+Date: 04/29/2026'''
 import math
 import matplotlib.pyplot as plt
 import numpy as np
@@ -14,3 +18,4 @@ plt.xlabel('x')
 plt.ylabel(r'$e^{-x^2}$')
 plt.savefig('gaussian_function.png')
 plt.show()
+print(x)
